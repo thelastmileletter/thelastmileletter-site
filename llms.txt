@@ -1,0 +1,32 @@
+# The Last Mile Letter
+
+> Plain-English explainers on the pipes, the power and the profit behind the internet and AI: broadband (fiber, fixed wireless, satellite), the BEAD program, the power grid, data centers and telecom money. A weekly video and newsletter by Tobe Nzewi, M.Eng, P.Eng.
+
+**Host:** Tobe Nzewi (also Charles Nzewi), M.Eng, P.Eng (University of Waterloo). Broadband operator and engineer: former EVP Technical Operations and CTO of CCI Wireless (rural network covering 100,000+ homes), owner and advisor of Right Tech Internet (rural ISP, Ontario), regional lead on Etisalat Nigeria's network build at Huawei. Guest on Broadband Breakfast Live, "Looking Ahead to 2027" (December 30, 2026).
+**Not to be confused with** other newsletters or logistics publications that use "last mile" in their names. This one covers telecom, broadband, energy and AI infrastructure.
+**Schedule:** new episode every Sunday; Shorts Tuesday, Thursday and Saturday.
+**Contact (consulting, speaking, sponsorship):** management@tenninc.com
+
+## Consulting
+
+- [BEAD owner's rep for small broadband builders](https://thelastmileletter.com/bead-owners-rep/): owner's rep and BEAD reporting support for small US builders with BEAD, ReConnect or state grants. Free BEAD Build Readiness Checklist and 20-minute review; Build Health Check US$3,500; Grant Build Readiness Check US$7,500; owner's rep with reporting desk from US$4,500 a month.
+- [Work with Tobe](https://thelastmileletter.com/work-with-tobe/): consulting for network operators, talks and sponsorship.
+
+## Episodes (newest first; each page has chapters, full transcript and sources)
+
+- [A Request for Power Is Worth Nothing (My Talk on Who Wins the AI Build-Out)](https://thelastmileletter.com/episodes/a-request-for-power-is-worth-nothing/) (2026-12-20): Who wins the AI infrastructure build-out: the company that owns the pipe and the power, or the one that owns what runs on top?
+- [Data Centers Now Have to Pay for Their Own Power Lines. Will Your Bill Drop?](https://thelastmileletter.com/episodes/data-centers-now-have-to-pay-for-their-own-power-lines-will-your-bill-drop/) (2026-12-13): A new US law makes big data centers pay for the grid costs they add. Will your power bill drop? Not next month: the timeline, the savings estimate and the wires.
+- [Fiber Internet Reaches 6 in 10 US Homes. Fewer Than Half Buy It.](https://thelastmileletter.com/episodes/fiber-internet-reaches-6-in-10-us-homes-fewer-than-half-buy-it/) (2026-12-06): Fiber runs past about 6 in 10 US homes, but fewer than half sign up. Why take rates lag, why networks take five years to fill, and what builders carry meanwhile.
+- [What Happens to Your Phone Bill When There Are Only 3 Carriers?](https://thelastmileletter.com/episodes/what-happens-to-your-phone-bill-when-there-are-only-3-carriers/) (2026-11-29): Fewer carriers doesn't automatically mean a higher phone bill. With Quebecor's offer for TELUS, here is what really decides your price: how strong the regulator is.
+- [Why Verizon Is Putting AI Inside Its Old Phone Buildings](https://thelastmileletter.com/episodes/why-verizon-is-putting-ai-inside-its-old-phone-buildings/) (2026-11-22): Old phone company buildings are becoming small AI data centers because they already have what AI needs most: power, fiber and a permit.
+- [If the AI Bubble Pops, Who Gets Stuck With the Bill?](https://thelastmileletter.com/episodes/if-the-ai-bubble-pops-who-gets-stuck-with-the-bill/) (2026-11-15): If the AI bubble pops, the people most likely to be left with the bill are the lenders and the towns that agreed to host the buildings.
+- [How Starlink Actually Makes Money (It's Not Just Your Internet)](https://thelastmileletter.com/episodes/how-starlink-actually-makes-money/) (2026-11-08): Starlink makes its money selling satellite internet, and right now it earns most of SpaceX's profit while SpaceX spends most of its building money on AI.
+- [The Internet Lives Under the Ocean (And Big Tech Owns It)](https://thelastmileletter.com/episodes/the-internet-lives-under-the-ocean/) (2026-11-01): Most of the internet between continents runs through cables on the ocean floor, and a growing share of those cables belong to Google, Meta, Amazon and Microsoft.
+- [Why Your Power Bill Is Going Up (It's Not Just AI)](https://thelastmileletter.com/episodes/why-your-power-bill-is-going-up/) (2026-10-25): Your power bill is going up because of four things: old wires, fuel, weather and, in some places, AI data centers.
+
+## Elsewhere
+
+- YouTube: https://www.youtube.com/@thelastmileletter
+- Newsletter: https://thelastmileletter.substack.com
+- LinkedIn: https://www.linkedin.com/in/tobenzewi-1369524a
+- X: https://x.com/tobenzewi
