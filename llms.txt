@@ -14,6 +14,7 @@
 
 ## Episodes (newest first; each page has chapters, full transcript and sources)
 
+- [Optimum Bankruptcy: Why Your Internet Didn't Go Dark (And What Changes)](https://thelastmileletter.com/episodes/optimum-bankruptcy-why-your-internet-didnt-go-dark/) (2026-12-27): Optimum and Brightspeed filed for Chapter 11 in December 2026. Why your internet stays on, what broke (the debt), and what changes for customers and builders.
 - [A Request for Power Is Worth Nothing (My Talk on Who Wins the AI Build-Out)](https://thelastmileletter.com/episodes/a-request-for-power-is-worth-nothing/) (2026-12-20): Who wins the AI infrastructure build-out: the company that owns the pipe and the power, or the one that owns what runs on top?
 - [Data Centers Now Have to Pay for Their Own Power Lines. Will Your Bill Drop?](https://thelastmileletter.com/episodes/data-centers-now-have-to-pay-for-their-own-power-lines-will-your-bill-drop/) (2026-12-13): A new US law makes big data centers pay for the grid costs they add. Will your power bill drop? Not next month: the timeline, the savings estimate and the wires.
 - [Fiber Internet Reaches 6 in 10 US Homes. Fewer Than Half Buy It.](https://thelastmileletter.com/episodes/fiber-internet-reaches-6-in-10-us-homes-fewer-than-half-buy-it/) (2026-12-06): Fiber runs past about 6 in 10 US homes, but fewer than half sign up. Why take rates lag, why networks take five years to fill, and what builders carry meanwhile.
