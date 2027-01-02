@@ -9,6 +9,13 @@ uploadDate). Pages changed in git since the last commit get today's lastmod.
 import datetime, glob, html as H, re, subprocess
 
 SITE = "https://thelastmileletter.com/"
+
+# Keep video structured data valid (see tools/fix_video_schema.py).
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fix_video_schema
+for _f in sorted(glob.glob("episodes/*/index.html")):
+    fix_video_schema.fix_file(_f)
 today = datetime.date.today().isoformat()
 
 
